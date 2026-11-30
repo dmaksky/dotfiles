@@ -1,8 +1,8 @@
 [tools]
 go = "1.27.3"
-"go:golang.org/x/tools/gopls" = "latest"
-node = "latest"
-python = "latest"
+"go:golang.org/x/tools/gopls" = "0.24.0"
+node = "26.13.0"
+python = "3.15.2"
 
 [env]
 GOPATH = "${HOME}/.local/share/go"

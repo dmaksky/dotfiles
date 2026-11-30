@@ -22,4 +22,4 @@ format = "[$tag]($style) "
 [character]
 success_symbol = "[>](bold green)"
 error_symbol = "[>](bold red)"
-vimcmd_symbol = "[<](bold magenta)"
+vimcmd_symbol = "[>](bold green)"
