@@ -104,6 +104,8 @@ if (( $+commands[zoxide] )); then
   eval "$(zoxide init zsh)"
 fi
 
+alias cd="z"
+
 # Pass / GnuPG
 if [[ -z $GNUPGHOME && -d $XDG_DATA_HOME/gnupg ]]; then
   export GNUPGHOME="$XDG_DATA_HOME/gnupg"
@@ -125,3 +127,6 @@ ssh() {
 
 # Mise
 eval "$(mise activate zsh)"
+
+# k8s
+alias kssh='LC_DP_TOKEN=`dp auth login &>/dev/null && sleep 5 && cat ~/.dp/access_token.json | base64` && export LC_DP_TOKEN && ssh kterm'

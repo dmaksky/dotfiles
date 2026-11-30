@@ -1,7 +1,7 @@
 add_newline = true
 command_timeout = 500
 
-format = "$directory$git_branch$line_break$character"
+format = "$directory$git_branch$git_commit$line_break$character"
 
 [directory]
 style = "bold blue"
@@ -9,8 +9,15 @@ truncation_length = 0
 truncate_to_repo = false
 
 [git_branch]
-style = "italic magenta"
+#style = "italic magenta"
+only_attached = true
 format = "[$branch]($style) "
+
+[git_commit]
+only_detached = false
+tag_disabled = false
+tag_symbol = ""
+format = "[$tag]($style) "
 
 [character]
 success_symbol = "[>](bold green)"

@@ -1,9 +1,9 @@
 [tools]
 go = "1.27.3"
+"go:golang.org/x/tools/gopls" = "latest"
 node = "latest"
 python = "latest"
 
 [env]
 GOPATH = "${HOME}/.local/share/go"
 GOBIN = "${HOME}/.local/bin/"
-
