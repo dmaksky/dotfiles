@@ -6,6 +6,12 @@ require('telescope').setup({
     find_files = {
       disable_devicons = true,
     },
+    buffers = {
+      disable_devicons = true,
+    },
+    live_grep = {
+      disable_devicons = true,
+    },
   },
 })
 

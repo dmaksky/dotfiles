@@ -6,6 +6,15 @@ export XDG_CACHE_HOME="${XDG_CACHE_HOME:-$HOME/.cache}"
 export EDITOR=nvim
 export VISUAL=nvim
 
+if [[ $OSTYPE == darwin* ]]; then
+  # ZSH Auto suggestions
+  source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+  # ZSH Completions
+  FPATH=$(brew --prefix)/share/zsh-completions:$FPATH
+  # ZSH FZF-TAB
+  source "/opt/homebrew/opt/fzf-tab/share/fzf-tab/fzf-tab.zsh"
+fi
+
 # Homebrew
 if [[ $OSTYPE == darwin* ]] && (( ! $+commands[brew] )); then
   for brew in /opt/homebrew/bin/brew /usr/local/bin/brew; do
@@ -126,3 +135,7 @@ ssh() {
 
 # k8s
 alias kssh='LC_DP_TOKEN=`dp auth login &>/dev/null && sleep 5 && cat ~/.dp/access_token.json | base64` && export LC_DP_TOKEN && ssh kterm'
+
+# Nessy PATH block begin
+export PATH='/Users/d.akshevskiy/.local/bin':$PATH
+# Nessy PATH block end

@@ -42,6 +42,7 @@ map('n', 'N', 'Nzzzv')
 
 -- Clipboard
 map('x', '<leader>p', '"_dP')
+map({ 'n', 'x' }, '<leader>P', '"+p')
 map({ 'n', 'x' }, '<leader>y', '"+y')
 map('n', '<leader>Y', '"+Y')
 
